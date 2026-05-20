@@ -1,0 +1,9 @@
+# Bazel output symlinks. The real output tree lives outside the workspace.
+/bazel-*
+/bazel-bin
+/bazel-out
+/bazel-testlogs
+
+# Local, user-specific Bazel config.
+/.bazelrc.local
+/.bazelrc.user
