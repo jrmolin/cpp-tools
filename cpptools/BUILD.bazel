@@ -3,7 +3,14 @@ load("@rules_cc//cc:defs.bzl", "cc_library")
 package(default_visibility = ["//visibility:public"])
 
 cc_library(
+    name = "dag",
+    srcs = ["dag.cc"],
+    hdrs = ["dag.h"],
+)
+
+cc_library(
     name = "cpptools",
     srcs = ["string_utils.cc"],
     hdrs = ["string_utils.h"],
+    deps = [":dag"],
 )

@@ -5,3 +5,9 @@ cc_test(
     srcs = ["string_utils_test.cc"],
     deps = ["//cpptools:cpptools"],
 )
+
+cc_test(
+    name = "dag_test",
+    srcs = ["dag_test.cc"],
+    deps = ["//cpptools:dag"],
+)

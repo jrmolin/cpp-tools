@@ -8,6 +8,9 @@ A small Bazel-based C++ tools repo with a reusable utility library and driver bi
 - `drivers/`: command-line binaries that depend on the library
 - `tests/`: `cc_test` targets
 
+Current utilities include string helpers and `//cpptools:dag`, a generic
+directed acyclic graph implementation in `cpptools/dag.h`.
+
 ## Common Commands
 
 Build everything:
